@@ -1,6 +1,5 @@
 ## Artificial Intelligence Course Materials
-### BS Software Engineering
-### University of the Punjab
+### BS Software Engineering, University of the Punjab
 ## Lecturer: Aleema Imran
 
 Welcome to the official repository for the university-level Artificial Intelligence course. This repository contains a complete collection of course resources, including lecture slides, hands-on labs, quizzes, and examinations.
