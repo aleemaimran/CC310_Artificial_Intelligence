@@ -1,0 +1,204 @@
+
+1 red ball, 4 yellow balls
+
+not replace -> second ball after first ball yellow -> 1/4
+
+replace -> 1/5
+
+-> 1 red ball, 3 yellow balls
+-> 1/4 = 0.25 -> P (a)
+
+P (a) * P (b) / P (b) = P ( a | b )
+
+
+P ( R -> a | Y -> b )
+
+first condition -> first ball -> Yellow
+
+2 balls drawn 
+
+---------------Case Not Replacing---------------
+
+Scenario 1 -> Y Y
+
+4/5 * 3/4 = 12/20 = 3/5 -> 60 percent -> 0.6
+
+Sceanrio 2 -> Y R
+
+4/5 * 1/4 = 4/20 = 1/5 -> 20 percent -> .2
+
+Scenario 3 -> R Y
+
+1/5 * 4/4 = 4/20 = 1/5 -> 20 percent -> .2
+
+Scenario 4 -> R R
+
+1/5 * 0/4 = zero -> 0 percent-> 0.0
+
+= 100 % -> Probability = 1
+
+P ( R | Y ) -> { first ball is yellow OR second ball is yellow } guaranteed
+
+first ball yellow 
+
+Sceario 1 & 2 -> fit the bill for condition 1 -> total possibilities 
+
+second condition -> { second ball must be red OR the first ball must be red }
+
+Scenario 2 -> fulfils second condition
+
+conditional probability -> (1/5) / ((1/5) + (3/5))
+1/5 / (4/5) = 1/5 * 5/4 = 1/4 -> .25 percent
+
+
+
+
+
+1 red ball, 4 yellow balls
+
+
+---------------Case Replacing---------------
+
+Scenario 1 -> Y Y
+4/5 * 4/5 = 16/25
+
+Sceanrio 2 -> Y R
+4/5 * 1/5 = 4/25
+
+Scenario 3 -> R Y
+1/5 * 4/5
+
+Scenario 4 -> R R
+1/5 * 1/5
+
+P ( R | Y ) -> 
+(4/25) / (16/25 + 4 /25 )
+4/25 / 20/25 = 4/25 * 25/20 = 4/20 = 20 percent
+
+
+P ( Die1 -> 6 and Die1 -> 2 )
+a -> 6
+b -> 2
+
+0
+
+1/6 * 1/6 = 1/36
+1/6 * 0/6 = 0
+
+BSEF24M505-MUHAMMAD AHMASH
+8:10 AM
+yes
+
+BSEF24M527-LAIBA TANVEER
+8:22 AM
+2 & 3
+
+BSEF24M527-LAIBA TANVEER
+8:38 AM
+independent
+
+BSEF24M507-MUHAMMAD QASIM
+8:40 AM
+1/25
+
+BSEF24M548-SARA MEHMOOD
+9:12 AM
+548
+
+BSEF24M534-MUHAMMAD BILAL
+9:12 AM
+534
+
+BSEF24M505-MUHAMMAD AHMASH
+9:12 AM
+505
+
+BSEF24M501-MUNEEB UR REHMAN
+9:12 AM
+501
+
+BSEF24M536-MUHAMMAD SAAD
+9:12 AM
+bsef24m536
+
+BSEF24M525-MUHAMMAD UZAIR
+9:12 AM
+525
+
+BSEF24M527-LAIBA TANVEER
+9:12 AM
+527
+
+BSEF24M522-QASIM ALI
+9:12 AM
+522
+
+BSEF24M537-MUHAMMAD HASNAIN
+9:12 AM
+537
+
+BSEF24M551-HASEEB ALI
+9:12 AM
+551
+
+BSEF24M529-ARSLAN AHMAD
+9:12 AM
+529
+
+BSEF24M542-HAFIZ ABDULLAH
+9:12 AM
+BSEF24M542 Hafiz Abdullah
+keep
+Pinned
+
+BSEF24M504-ABDULLAH ABDUL HAMID
+9:12 AM
+504
+
+BSEF24M520-USMAN GHANI
+9:12 AM
+520
+
+BSEF24M514-MAHAM WAHEED
+9:12 AM
+514
+
+BSEF24M507-MUHAMMAD QASIM
+9:12 AM
+507
+
+BSEF24M544-ABDUL MANAN
+9:12 AM
+544
+
+BSEF24M539-HAMZA REHMAN
+9:12 AM
+539
+
+BSEF24M547-MUHAMMAD HAMMAD
+9:12 AM
+547
+
+BSEF24M535-SAFA SAEED
+9:13 AM
+535
+
+BSEF24M516-HIFZA RASOOL
+9:13 AM
+516
+
+BSEF24M529-ARSLAN AHMAD
+9:13 AM
+529
+
+BSEF24M545-AHMAR REHMAN
+9:13 AM
+545
+
+BSEF24M518-FAIQA NOOR
+9:13 AM
+518
+
+BSEF24M543-MINAHIL IRFAN
+9:14 AM
+543
