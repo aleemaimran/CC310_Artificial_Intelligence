@@ -9,6 +9,7 @@ Welcome to the official repository for the university-level Artificial Intellige
 * **Course Title:** Artificial Intelligence
 * **Course Code:** CC-310
 * **Degree Program:** BS Software Engineering (BSSE)
+* **Semester:** Spring 2026
 * **Institution:** University of the Punjab
 * **Lecturer:** Aleema Imran
 
