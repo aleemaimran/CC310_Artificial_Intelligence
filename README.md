@@ -1,4 +1,4 @@
-## Artificial Intelligence Course Materials
+## Artificial Intelligence Course Materials - Course Code: CC-310
 ### BS Software Engineering, University of the Punjab
 ## Lecturer: Aleema Imran
 
