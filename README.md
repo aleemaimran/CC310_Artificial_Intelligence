@@ -1,8 +1,18 @@
-## Artificial Intelligence Course Materials - Course Code: CC-310
-### BS Software Engineering, University of the Punjab
-## Lecturer: Aleema Imran
+## Artificial Intelligence Course Materials (CC-310)
 
 Welcome to the official repository for the university-level Artificial Intelligence course. This repository contains a complete collection of course resources, including lecture slides, hands-on labs, quizzes, and examinations.
+
+---
+
+### Course Details
+
+* **Course Title:** Artificial Intelligence
+* **Course Code:** CC-310
+* **Degree Program:** BS Software Engineering (BSSE)
+* **Institution:** University of the Punjab
+* **Lecturer:** Aleema Imran
+
+---
 
 ### Repository Structure
 
